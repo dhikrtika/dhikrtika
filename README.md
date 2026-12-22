@@ -1,5 +1,7 @@
 ## Hey, I'm Dhika 👋
 
+![Digging into data, teaching machines to read, building things that feel clear](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1200&color=8AB4F8&vCenter=true&width=620&height=36&lines=Digging+into+data+to+see+what+it+says;Teaching+machines+to+read;Building+things+that+feel+clear)
+
 Informatics student at Universitas Udayana. I enjoy digging into data to see what it says, and I'm always trying to build things that are clear and pleasant to use.
 
 ---
@@ -26,6 +28,17 @@ Right now I'm getting comfortable with Python for data analysis and machine lear
 
 ---
 
+### Pac-Man vs my commits
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhikrtika/dhikrtika/output/pacman-contribution-graph-dark.svg">
+  <img src="https://raw.githubusercontent.com/dhikrtika/dhikrtika/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man eating my GitHub contribution graph">
+</picture>
+
+---
+
 ### Find me
 
 [LinkedIn](https://linkedin.com/in/dhikaartika) · [Email](mailto:dhikaartikanurdi@gmail.com)
+
+🌐 [dhikaartika.vercel.app](https://dhikaartika.vercel.app)
